@@ -1,0 +1,14 @@
+{
+  "__global__": {
+    "action": "remove_duplicates",
+    "strategy": "drop_duplicates"
+  },
+  "age": {
+    "action": "fill_missing",
+    "strategy": "median"
+  },
+  "score": {
+    "action": "fill_missing",
+    "strategy": "mean"
+  }
+}

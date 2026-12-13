@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated reports (healing_rules.json is kept as the default rule set)
+exports/*
+!exports/.gitkeep
+!exports/healing_rules.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
